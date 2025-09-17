@@ -107,7 +107,7 @@ class PromptTemplateService {
             lowerName.contains("migration") -> "/icons/migration.svg"
             lowerName.contains("validation") || lowerName.contains("validate") -> "/icons/data-validation.svg"
             lowerName.contains("etl") || lowerName.contains("pipeline") -> "/icons/etl.svg"
-            else -> "/icons/studio-icon.svg" // Default icon
+            else -> "/icons/promptdeck-logo.svg" // Default icon
         }
     }
 

@@ -1,6 +1,6 @@
 # Prompt Deck
 
-![Prompt Deck Logo](src/main/resources/icons/studio-icon.svg)
+![Prompt Deck Logo](src/main/resources/icons/promptdeck-logo.svg)
 
 ## Overview
 
