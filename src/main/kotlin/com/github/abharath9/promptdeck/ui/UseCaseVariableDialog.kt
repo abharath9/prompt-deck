@@ -403,8 +403,22 @@ class UseCaseVariableDialog private constructor(
 
     companion object {
         fun showWithWarning(project: Project, useCase: UseCase): UseCaseVariableDialog? {
-            // For now, just return the dialog - we'll add Langfuse check later
-            return UseCaseVariableDialog(project, useCase)
+            // Show important notice dialog first
+            val result = Messages.showDialog(
+                project,
+                "Start new Agent chat before sending to Copilot.",
+                "Important Notice",
+                arrayOf("Cancel", "Continue"),
+                1, // Default button index (Continue)
+                Messages.getInformationIcon()
+            )
+
+            // If user clicked Continue (index 1), show the variable dialog
+            return if (result == 1) {
+                UseCaseVariableDialog(project, useCase)
+            } else {
+                null // User cancelled
+            }
         }
     }
 }
