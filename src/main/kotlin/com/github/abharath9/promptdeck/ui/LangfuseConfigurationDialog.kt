@@ -69,8 +69,7 @@ class LangfuseConfigurationDialog(private val project: Project?) : DialogWrapper
                 "<b>Instructions:</b><br>" +
                 "1. Enter your Langfuse instance URL<br>" +
                 "2. Provide your public and secret keys<br>" +
-                "3. Click 'Test Connection' to verify<br>" +
-                "4. Click 'OK' to save the configuration" +
+                "3. Click 'OK' to save the configuration" +
                 "</body></html>")
         panel.add(instructions, gbc)
 
