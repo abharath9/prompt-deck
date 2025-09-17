@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-09-17T03:50:03.417Z" hostname="EXPGHFW3P69RQ" time="0.249">
+  <properties/>
+  <testcase name="testServiceClassExists" classname="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" time="0.001"/>
+  <testcase name="testServiceHasExecutePromptMethod" classname="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" time="0.001"/>
+  <testcase name="testClipboardFunctionality" classname="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" time="0.242"/>
+  <testcase name="testPromptValidation" classname="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" time="0.003"/>
+  <testcase name="testServiceHasGetInstanceMethod" classname="com.github.abharath9.promptdeck.services.CopilotIntegrationServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

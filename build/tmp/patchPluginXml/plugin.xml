@@ -1,0 +1,81 @@
+<idea-plugin>
+  <id>com.github.abharath9.promptdeck</id>
+  <name>Prompt Deck</name>
+  <vendor email="abharath9@gmail.com" url="https://github.com/abharath9/prompt-deck">GitHub</vendor>
+  <category>AI Assistant</category>
+  <!-- Add marketplace-required version info -->
+  <version>1.0.0</version>
+  <!-- Add resource bundle for internationalization support -->
+  <resource-bundle>messages.PromptDeckBundle</resource-bundle>
+  <description><![CDATA[<h2>Prompt Deck - Visual Prompt Orchestration for AI Development</h2>
+
+    <p>A powerful UI-driven plugin that transforms how developers interact with AI assistants through visual use case cards and template-based prompt generation.</p>
+
+    <h3>Key Features:</h3>
+    <ul>
+        <li><strong>Visual Use Case Execution</strong>: Click intuitive icons instead of manually crafting prompts</li>
+        <li><strong>Template Management</strong>: Centralized prompt templates with variable substitution</li>
+        <li><strong>Category Organization</strong>: Organized by Data Validation, ETL, Analysis, Documentation, Testing, Migration</li>
+        <li><strong>Langfuse Integration</strong>: Professional prompt management and versioning</li>
+        <li><strong>GitHub Copilot Integration</strong>: Seamless AI-powered code assistance</li>
+        <li><strong>Dynamic Forms</strong>: Auto-generated input forms based on template variables</li>
+    </ul>
+
+    <h3>Use Cases:</h3>
+    <ul>
+        <li><strong>Data Validation</strong>: Automated quality checks, null/duplicate detection</li>
+        <li><strong>ETL Implementation</strong>: Pipeline generation, data transformation logic</li>
+        <li><strong>Data Analysis</strong>: Statistical summaries, trend identification</li>
+        <li><strong>Documentation</strong>: Automated documentation generation</li>
+        <li><strong>Testing</strong>: Test case generation and validation</li>
+        <li><strong>Migration</strong>: Database/schema migration assistance</li>
+    </ul>
+
+    <p>Perfect for data engineers, analysts, and developers who want to streamline their AI-assisted workflows with consistent, reusable prompts.</p>
+
+    <p><strong>Privacy:</strong> All processing happens locally. External integrations are optional and user-controlled. See our privacy policy for details.</p>
+
+    <p><strong>Note:</strong> This plugin generates prompts that can be used with any AI assistant. For best results with GitHub Copilot, ensure you have it installed separately.</p>]]></description>
+  <change-notes><![CDATA[<h3>Version 1.0.0</h3>
+    <ul>
+        <li><strong>Major Rewrite:</strong> Complete architecture overhaul</li>
+        <li><strong>Dynamic Prompt Cards:</strong> Prompt cards now dynamically populated from Langfuse</li>
+        <li><strong>Langfuse Client Integration:</strong> Direct integration with Langfuse API for real-time prompt fetching</li>
+        <li><strong>Template Compilation:</strong> Advanced template compilation with variable substitution</li>
+        <li><strong>Enhanced Configuration:</strong> Comprehensive Langfuse credential management</li>
+        <li><strong>Improved User Guide:</strong> Streamlined documentation with visual screenshots</li>
+        <li><strong>Better Error Handling:</strong> Robust connection testing and error reporting</li>
+    </ul>
+
+    <h3>Version 1.0.0</h3>
+    <ul>
+        <li>Initial release with visual prompt orchestration</li>
+        <li>Six main categories: Data Validation, ETL, Analysis, Documentation, Testing, Migration</li>
+        <li>Langfuse integration for prompt template management</li>
+        <li>GitHub Copilot integration for seamless AI assistance</li>
+        <li>Dynamic variable input forms</li>
+        <li>Modern UI with right-side tool window</li>
+        <li>Configurable backend API integration</li>
+    </ul>]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.java</depends>
+  <!-- Define minimum Java runtime requirements -->
+  <idea-version since-build="242" until-build="253.*" />
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow id="PromptDeck" displayName="Prompt Deck" anchor="right" factoryClass="com.github.abharath9.promptdeck.ui.UseCaseStudioToolWindowFactory" icon="/icons/promptdeck-logo.svg" />
+    <applicationConfigurable parentId="tools" instance="com.github.abharath9.promptdeck.settings.UseCaseStudioConfigurable" id="com.github.abharath9.promptdeck.settings" displayName="Prompt Deck Settings" />
+    <applicationConfigurable parentId="tools" instance="com.github.abharath9.promptdeck.settings.LangfuseConfigurable" id="com.github.abharath9.promptdeck.langfuse.settings" displayName="Langfuse Integration" />
+    <applicationService serviceImplementation="com.github.abharath9.promptdeck.services.PromptTemplateService" />
+    <applicationService serviceImplementation="com.github.abharath9.promptdeck.services.CopilotIntegrationService" />
+    <applicationService serviceImplementation="com.github.abharath9.promptdeck.services.PromptApiService" />
+    <applicationService serviceImplementation="com.github.abharath9.promptdeck.config.LangfuseClientConfig" />
+    <applicationService serviceImplementation="com.github.abharath9.promptdeck.settings.LangfuseSettings" />
+    <notificationGroup id="PromptDeck" displayType="BALLOON" key="notification.group.promptdeck" />
+  </extensions>
+  <actions>
+    <group id="PromptDeck.Actions" text="Prompt Deck" popup="true">
+      <add-to-group group-id="ToolsMenu" anchor="last" />
+      <action id="PromptDeck.OpenWindow" class="com.github.abharath9.promptdeck.actions.OpenStudioAction" text="Open Prompt Deck" description="Open the Prompt Deck tool window" />
+    </group>
+  </actions>
+</idea-plugin>

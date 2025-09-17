@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 { fill: #27AE60; }
+      .cls-2 { fill: #2ECC71; }
+      .cls-3 { fill: white; }
+    </style>
+  </defs>
+  <!-- Shield background -->
+  <path class="cls-1" d="M8 1 C10 1, 13 2, 13 2 L13 8 C13 12, 8 15, 8 15 C8 15, 3 12, 3 8 L3 2 C3 2, 6 1, 8 1 Z"/>
+  <!-- Shield highlight -->
+  <path class="cls-2" d="M8 1.5 C9.5 1.5, 12 2.3, 12 2.3 L12 7.8 C12 11.2, 8 14, 8 14 C8 14, 4 11.2, 4 7.8 L4 2.3 C4 2.3, 6.5 1.5, 8 1.5 Z"/>
+  <!-- Checkmark -->
+  <path class="cls-3" d="M6 8 L7.2 9.5 L10.5 6" stroke="white" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
