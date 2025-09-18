@@ -7,6 +7,7 @@
 Prompt Deck is a powerful UI-driven IntelliJ IDEA plugin that transforms how developers interact with AI assistants through visual use case cards and template-based prompt generation. Instead of manually crafting prompts, developers can click intuitive icons and fill dynamic forms to generate professional, consistent prompts.
 
 ![Prompt Deck Interface](docs/images/prompt-cards.png)
+![PromptPilot Interface](docs/images/prompt-card-form.png)
 
 ## Key Features
 

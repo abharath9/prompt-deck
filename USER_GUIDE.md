@@ -41,6 +41,7 @@ Prompt Deck requires Langfuse to fetch prompt templates. No built-in templates a
 4. Click **Execute** → prompt copied to clipboard or sent to Copilot
 
 ![Prompt Cards Interface](docs/images/prompt-cards.png)
+![Prompt Cards Interface](docs/images/prompt-card-form.png)
 
 ## Use Case Categories
 
