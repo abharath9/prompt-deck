@@ -146,7 +146,7 @@ class PromptApiService {
 
         // Pattern matching for different categories
         when {
-            lowerName.contains("migration") || lowerName.contains("multipass") || lowerName.contains("rcp") -> {
+            lowerName.contains("migration") -> {
                 tags.add("migration")
             }
             lowerName.contains("validation") || lowerName.contains("validate") || lowerName.contains("data-validation") -> {

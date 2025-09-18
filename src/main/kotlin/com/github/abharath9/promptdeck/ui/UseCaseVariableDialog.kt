@@ -185,7 +185,10 @@ class UseCaseVariableDialog private constructor(
 
         val label = JBLabel("$variable:").apply {
             font = font.deriveFont(Font.BOLD, 12f)
-            preferredSize = Dimension(120, -1)
+            // Calculate minimum width needed for the text to prevent truncation
+            val metrics = getFontMetrics(font)
+            val textWidth = metrics.stringWidth("$variable:")
+            preferredSize = Dimension(maxOf(textWidth + 10, 120), -1) // Add 10px padding, minimum 120px
         }
 
         val textField = JBTextField().apply {
