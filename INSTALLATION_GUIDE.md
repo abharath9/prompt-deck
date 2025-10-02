@@ -9,7 +9,10 @@
 
 ## Installation Steps
 
-### Method 1: Install from ZIP (Recommended)
+### Method 1: Install from Intellij IDE Marketplace
+![intellij-marketplace.png](docs/images/intellij-marketplace.png)
+
+### Method 2: Install from ZIP (Recommended)
 1. Download the `Prompt-Deck-1.0.0.zip` file
 2. Open IntelliJ IDEA
 3. Go to **Settings/Preferences** → **Plugins**
@@ -17,7 +20,7 @@
 5. Select the `Prompt-Deck-1.0.0.zip` file
 6. Click **OK** and restart IntelliJ IDEA
 
-### Method 2: Manual JAR Installation
+### Method 3: Manual JAR Installation
 1. Extract the ZIP file to get the plugin JAR
 2. Copy the JAR to your IntelliJ plugins directory:
    - **macOS:** `~/Library/Application Support/JetBrains/IntelliJIdea{VERSION}/plugins/`
